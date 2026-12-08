@@ -58,6 +58,12 @@
       <video:publication_date>2026-09-17</video:publication_date>
     </video:video>
   </url>
+  <url><loc>https://atlasidentity.net/news/different-locations-same-time/</loc><lastmod>2026-12-08</lastmod>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/home/lens.jpg</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
+  </url>
   <url><loc>https://atlasidentity.net/news/identity-routing-fabric/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
@@ -68,12 +74,6 @@
     <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-logo-light-bg.png</image:loc></image:image>
-    <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
-  </url>
-  <url><loc>https://atlasidentity.net/news/two-locations-at-once/</loc><lastmod>2026-12-08</lastmod>
-    <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
-    <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
-    <image:image><image:loc>https://atlasidentity.net/assets/home/lens.jpg</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
   </url>
 </urlset>
