@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-  <url><loc>https://atlasidentity.net/</loc><lastmod>2026-12-05</lastmod>
+  <url><loc>https://atlasidentity.net/</loc><lastmod>2026-12-08</lastmod>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-app-icon.png</image:loc></image:image>
@@ -31,12 +31,12 @@
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
   </url>
-  <url><loc>https://atlasidentity.net/news/</loc><lastmod>2026-12-05</lastmod>
+  <url><loc>https://atlasidentity.net/news/</loc><lastmod>2026-12-08</lastmod>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
   </url>
-  <url><loc>https://atlasidentity.net/atlas/how-it-works/</loc><lastmod>2026-12-04</lastmod>
+  <url><loc>https://atlasidentity.net/atlas/how-it-works/</loc><lastmod>2026-12-08</lastmod>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/app/home.png</image:loc></image:image>
@@ -45,7 +45,7 @@
     <image:image><image:loc>https://atlasidentity.net/assets/app/advanced.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
   </url>
-  <url><loc>https://atlasidentity.net/atlas/video/</loc><lastmod>2026-12-05</lastmod>
+  <url><loc>https://atlasidentity.net/atlas/video/</loc><lastmod>2026-12-08</lastmod>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
@@ -68,6 +68,12 @@
     <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-logo-light-bg.png</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
+  </url>
+  <url><loc>https://atlasidentity.net/news/two-locations-at-once/</loc><lastmod>2026-12-08</lastmod>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/home/lens.jpg</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
   </url>
 </urlset>
