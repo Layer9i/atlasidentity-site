@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-  <url><loc>https://atlasidentity.net/</loc><lastmod>2026-12-03</lastmod>
+  <url><loc>https://atlasidentity.net/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-app-icon.png</image:loc></image:image>
@@ -31,12 +31,12 @@
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
   </url>
-  <url><loc>https://atlasidentity.net/news/</loc><lastmod>2026-12-03</lastmod>
+  <url><loc>https://atlasidentity.net/news/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
   </url>
-  <url><loc>https://atlasidentity.net/atlas/how-it-works/</loc><lastmod>2026-12-03</lastmod>
+  <url><loc>https://atlasidentity.net/atlas/how-it-works/</loc><lastmod>2026-12-04</lastmod>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/app/home.png</image:loc></image:image>
@@ -45,26 +45,26 @@
     <image:image><image:loc>https://atlasidentity.net/assets/app/advanced.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
   </url>
-  <url><loc>https://atlasidentity.net/atlas/video/</loc><lastmod>2026-12-03</lastmod>
+  <url><loc>https://atlasidentity.net/atlas/video/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
     <video:video>
       <video:thumbnail_loc>https://atlasidentity.net/assets/video/atlas-identity-overview-poster.jpg</video:thumbnail_loc>
       <video:title>ATLAS identity overview</video:title>
-      <video:description>A three-minute overview of ATLAS identity: one identity you hold, that follows you across every device, and that sites can trust.</video:description>
+      <video:description>A three-minute overview of ATLAS identity, your internet privacy engine.</video:description>
       <video:content_loc>https://atlasidentity.net/assets/video/atlas-identity-overview.mp4</video:content_loc>
       <video:duration>194</video:duration>
       <video:publication_date>2026-09-17</video:publication_date>
     </video:video>
   </url>
-  <url><loc>https://atlasidentity.net/news/identity-routing-fabric/</loc><lastmod>2026-12-03</lastmod>
+  <url><loc>https://atlasidentity.net/news/identity-routing-fabric/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/home/lens.jpg</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
   </url>
-  <url><loc>https://atlasidentity.net/news/new-look/</loc><lastmod>2026-12-03</lastmod>
+  <url><loc>https://atlasidentity.net/news/new-look/</loc><lastmod>2026-12-05</lastmod>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-logo-light-bg.png</image:loc></image:image>
