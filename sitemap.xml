@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-  <url><loc>https://atlasidentity.net/</loc><lastmod>2026-12-08</lastmod>
+  <url><loc>https://atlasidentity.net/</loc><lastmod>2026-12-13</lastmod>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-app-icon.png</image:loc></image:image>
@@ -45,7 +45,7 @@
     <image:image><image:loc>https://atlasidentity.net/assets/app/advanced.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
   </url>
-  <url><loc>https://atlasidentity.net/atlas/video/</loc><lastmod>2026-12-08</lastmod>
+  <url><loc>https://atlasidentity.net/atlas/video/</loc><lastmod>2026-12-13</lastmod>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
@@ -55,7 +55,7 @@
       <video:description>A three-minute overview of ATLAS identity, your internet privacy engine.</video:description>
       <video:content_loc>https://atlasidentity.net/assets/video/atlas-identity-overview.mp4</video:content_loc>
       <video:duration>194</video:duration>
-      <video:publication_date>2026-09-17</video:publication_date>
+      <video:publication_date>2026-09-17T12:00:00-04:00</video:publication_date>
     </video:video>
   </url>
   <url><loc>https://atlasidentity.net/news/different-locations-same-time/</loc><lastmod>2026-12-08</lastmod>
