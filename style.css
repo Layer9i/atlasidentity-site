@@ -1049,3 +1049,21 @@ h1 .h1-line { display:block; color:inherit; }
 /* Green brand (owner, 2026-11-02): the blue photos are shifted to green until new artwork exists. */
 img[src*="assets/home/"]{filter:hue-rotate(-85deg) saturate(1.05)}
 img[src*="assets/home/app-"],img[src*="assets/home/changed"],img[src*="assets/home/working"],img[src*="assets/home/identity-v3"]{filter:none}
+
+/* Videos page (owner approved mock-up videos-page-v1, 2026-12-19) */
+.video-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin:40px 0 0}
+.video-card{display:block;text-decoration:none;color:inherit;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .15s ease,box-shadow .15s ease}
+.video-card:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(5,10,28,.12)}
+.video-thumb{position:relative;aspect-ratio:16/9;background:#050A1C}
+.video-thumb picture{display:block;width:100%;height:100%}
+.video-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.video-thumb::after{content:"";position:absolute;left:50%;top:50%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;background:rgba(5,10,28,.72) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M9 6.5v11l9-5.500z'/%3E%3C/svg%3E") center/34px no-repeat;border:2px solid rgba(255,255,255,.85)}
+.video-length{position:absolute;right:10px;bottom:10px;background:rgba(5,10,28,.85);color:#fff;font-size:13px;font-weight:600;padding:3px 8px;border-radius:6px}
+.video-card-body{padding:20px 22px 22px}
+.video-card-body h3{margin:0 0 6px;font-size:20px}
+.video-card-body p{margin:0;color:var(--muted);font-size:15px;line-height:1.6}
+.video-date{display:block;margin-bottom:8px;color:var(--muted);font-size:13px;font-weight:600;letter-spacing:.03em;text-transform:uppercase}
+.video-more{display:flex;gap:18px;flex-wrap:wrap;margin-top:28px}
+@media (max-width:760px){.video-grid{grid-template-columns:1fr}}
+/* Phones: the top menu is hidden, as on the home page; seven links do not fit the bar. */
+@media (max-width:760px){.site-header .navlinks{display:none}}

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-  <url><loc>https://atlasidentity.net/</loc><lastmod>2026-12-14</lastmod>
+  <url><loc>https://atlasidentity.net/</loc><lastmod>2026-12-19</lastmod>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/home/phones-tilted-v3.webp</image:loc></image:image>
@@ -15,27 +15,36 @@
     <image:image><image:loc>https://atlasidentity.net/assets/home/working-v3.jpg</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
   </url>
-  <url><loc>https://atlasidentity.net/privacy.html</loc><lastmod>2026-12-14</lastmod>
+  <url><loc>https://atlasidentity.net/privacy.html</loc><lastmod>2026-12-19</lastmod>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
   </url>
-  <url><loc>https://atlasidentity.net/terms.html</loc><lastmod>2026-12-14</lastmod>
+  <url><loc>https://atlasidentity.net/terms.html</loc><lastmod>2026-12-19</lastmod>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
   </url>
-  <url><loc>https://atlasidentity.net/trust.html</loc><lastmod>2026-12-14</lastmod>
+  <url><loc>https://atlasidentity.net/trust.html</loc><lastmod>2026-12-19</lastmod>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
   </url>
-  <url><loc>https://atlasidentity.net/news/</loc><lastmod>2026-12-15</lastmod>
+  <url><loc>https://atlasidentity.net/news/</loc><lastmod>2026-12-19</lastmod>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
   </url>
-  <url><loc>https://atlasidentity.net/atlas/how-it-works/</loc><lastmod>2026-12-14</lastmod>
+  <url><loc>https://atlasidentity.net/videos/</loc><lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/video/on-holiday-poster.jpg</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/video/work-anywhere-with-confidence-poster.jpg</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/video/stay-connected-on-your-terms-poster.jpg</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/video/atlas-identity-overview-poster.jpg</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
+  </url>
+  <url><loc>https://atlasidentity.net/atlas/how-it-works/</loc><lastmod>2026-12-19</lastmod>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/app/home.png</image:loc></image:image>
@@ -44,7 +53,7 @@
     <image:image><image:loc>https://atlasidentity.net/assets/app/advanced.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
   </url>
-  <url><loc>https://atlasidentity.net/atlas/video/</loc><lastmod>2026-12-14</lastmod>
+  <url><loc>https://atlasidentity.net/atlas/video/</loc><lastmod>2026-12-19</lastmod>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
@@ -57,22 +66,79 @@
       <video:publication_date>2026-09-17T12:00:00-04:00</video:publication_date>
     </video:video>
   </url>
-  <url><loc>https://atlasidentity.net/news/different-locations-same-time/</loc><lastmod>2026-12-15</lastmod>
+  <url><loc>https://atlasidentity.net/news/different-locations-same-time/</loc><lastmod>2026-12-19</lastmod>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/home/lens.jpg</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
   </url>
-  <url><loc>https://atlasidentity.net/news/identity-routing-fabric/</loc><lastmod>2026-12-15</lastmod>
+  <url><loc>https://atlasidentity.net/news/identity-routing-fabric/</loc><lastmod>2026-12-19</lastmod>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/home/lens.jpg</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
   </url>
-  <url><loc>https://atlasidentity.net/news/new-look/</loc><lastmod>2026-12-15</lastmod>
+  <url><loc>https://atlasidentity.net/news/new-look/</loc><lastmod>2026-12-19</lastmod>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-logo-light-bg.png</image:loc></image:image>
     <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
+  </url>
+  <url><loc>https://atlasidentity.net/news/video-on-holiday/</loc><lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/video/on-holiday-poster.jpg</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
+  </url>
+  <url><loc>https://atlasidentity.net/news/video-stay-connected-on-your-terms/</loc><lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/video/stay-connected-on-your-terms-poster.jpg</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
+  </url>
+  <url><loc>https://atlasidentity.net/news/video-work-anywhere-with-confidence/</loc><lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/video/work-anywhere-with-confidence-poster.jpg</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
+  </url>
+  <url><loc>https://atlasidentity.net/videos/on-holiday/</loc><lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://atlasidentity.net/assets/video/on-holiday-poster.jpg</video:thumbnail_loc>
+      <video:title>On holiday: ATLAS identity</video:title>
+      <video:description>On holiday, and the sites you rely on back home don't recognize you? ATLAS identity lets you choose where each part of your online life connects from.</video:description>
+      <video:content_loc>https://atlasidentity.net/assets/video/on-holiday.mp4</video:content_loc>
+      <video:duration>36</video:duration>
+      <video:publication_date>2026-12-18T12:00:00-05:00</video:publication_date>
+    </video:video>
+  </url>
+  <url><loc>https://atlasidentity.net/videos/stay-connected-on-your-terms/</loc><lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://atlasidentity.net/assets/video/stay-connected-on-your-terms-poster.jpg</video:thumbnail_loc>
+      <video:title>Stay connected on your terms: ATLAS identity</video:title>
+      <video:description>One person. One device. Multiple personas. Multiple geographic endpoints. One coordinated system.</video:description>
+      <video:content_loc>https://atlasidentity.net/assets/video/stay-connected-on-your-terms.mp4</video:content_loc>
+      <video:duration>39</video:duration>
+      <video:publication_date>2026-12-11T12:00:00-05:00</video:publication_date>
+    </video:video>
+  </url>
+  <url><loc>https://atlasidentity.net/videos/work-anywhere-with-confidence/</loc><lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/layer9i-logo.png</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-lockup-green.png</image:loc></image:image>
+    <image:image><image:loc>https://atlasidentity.net/assets/brand/atlas-identity-logo.png</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://atlasidentity.net/assets/video/work-anywhere-with-confidence-poster.jpg</video:thumbnail_loc>
+      <video:title>Work anywhere with confidence: ATLAS identity</video:title>
+      <video:description>ATLAS identity gives you greater flexibility and control over how the different parts of your digital life connect to the internet.</video:description>
+      <video:content_loc>https://atlasidentity.net/assets/video/work-anywhere-with-confidence.mp4</video:content_loc>
+      <video:duration>38</video:duration>
+      <video:publication_date>2026-12-14T12:00:00-05:00</video:publication_date>
+    </video:video>
   </url>
 </urlset>
